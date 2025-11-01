@@ -1,0 +1,272 @@
+[
+  {
+    "image": "https://www.apple.com/v/app-store/c/images/overview/icon_appstore__ev0z770zyxoy_large_2x.png",
+    "title": "SnapEase",
+    "companyName": "Pixel Labs",
+    "id": 1,
+    "description": "Quick photo editing app with AI filters and auto-enhance tools.",
+    "size": 42,
+    "reviews": 12800,
+    "ratingAvg": 4.5,
+    "downloads": "2.3M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 3900 },
+      { "name": "5 star", "count": 8700 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/rhfTcqx0aoeng7m8kHcyDpJIf8HEO4kvQ2bAXS3pXLiY_GJqg0iScNy-axUq9z9UvQ",
+    "title": "FitTrack Pro",
+    "companyName": "WellBeing Inc.",
+    "id": 2,
+    "description": "Health and fitness tracker with calorie counting and step goals.",
+    "size": 65,
+    "reviews": 23000,
+    "ratingAvg": 4.3,
+    "downloads": "5.6M",
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2800 },
+      { "name": "4 star", "count": 6700 },
+      { "name": "5 star", "count": 11400 }
+    ]
+  },
+  {
+    "image": "https://img.utdstc.com/icon/123/740/1237409160397fa2978b3152f26a41875729ccb3a96c1991a0f0534ae7096e48:200",
+    "title": "NoteNest",
+    "companyName": "BrightMind",
+    "id": 3,
+    "description": "Organize your notes, lists, and ideas with sync and sharing.",
+    "size": 25,
+    "reviews": 8900,
+    "ratingAvg": 4.7,
+    "downloads": "1.9M",
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 230 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 5150 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Google_Duo_icon.svg/1200px-Google_Duo_icon.svg.png",
+    "title": "Budgetly",
+    "companyName": "FinCraft",
+    "id": 4,
+    "description": "Smart expense tracker with automatic categorization and insights.",
+    "size": 38,
+    "reviews": 6700,
+    "ratingAvg": 4.2,
+    "downloads": "1.2M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 450 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 2650 }
+    ]
+  },
+  {
+    "image": "https://downloadr2.apkmirror.com/wp-content/uploads/2025/05/54/682c13950ae59_com.duolingo.png",
+    "title": "SoundSphere",
+    "companyName": "Wave Audio",
+    "id": 5,
+    "description": "High-quality music player with cloud streaming and equalizer.",
+    "size": 60,
+    "reviews": 15800,
+    "ratingAvg": 4.6,
+    "downloads": "4M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 9700 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/kmxAt02yG8Hp-TzZHDoRGFtB70QFz7njpWQzQp8KANztd-DozlJipu8tprSn80Q8pw",
+    "title": "TravelMate",
+    "companyName": "GlobeTech",
+    "id": 6,
+    "description": "Plan trips, track itineraries, and discover new destinations easily.",
+    "size": 48,
+    "reviews": 9200,
+    "ratingAvg": 4.1,
+    "downloads": "1.8M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 2900 },
+      { "name": "5 star", "count": 3500 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/VYvJqGnrQiKkbbyLyMeiL-GM3go4tBIA64uVEGQazLXD4p_M3F45kHyt42o_6d5VXA",
+    "title": "EduZone",
+    "companyName": "Learnify",
+    "id": 7,
+    "description": "Online learning platform with quizzes, lectures, and progress tracking.",
+    "size": 80,
+    "reviews": 34000,
+    "ratingAvg": 4.8,
+    "downloads": "8M",
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 23500 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/aP7LHNpjMJJxoR8jRPPdVPlISDNNkFBKKmdODDp0uRNlL3YTugEdNEcHJgKBeRV8eeuU",
+    "title": "Taskify",
+    "companyName": "NextWave",
+    "id": 8,
+    "description": "Minimalist task management app with daily reminders and themes.",
+    "size": 28,
+    "reviews": 5400,
+    "ratingAvg": 4.4,
+    "downloads": "0.95M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 1950 }
+    ]
+  },
+  {
+    "image": "https://support.apple.com/content/dam/edam/applecare/images/en_US/psp/psp_heroes/mini-hero-safari.png",
+    "title": "GameBoost",
+    "companyName": "CorePlay Studios",
+    "id": 9,
+    "description": "Optimize your mobile gaming performance and reduce lag.",
+    "size": 50,
+    "reviews": 11200,
+    "ratingAvg": 4.0,
+    "downloads": "2.7M",
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 3900 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/wGPyxcK3HmpgEr24tSz613ySUZ_BdWlwGvOy_i3Z2G093a6fKQDusou3WmdH_wyVARyA",
+    "title": "CookBook+",
+    "companyName": "HomeTaste",
+    "id": 10,
+    "description": "Thousands of recipes with step-by-step video guidance and grocery lists.",
+    "size": 55,
+    "reviews": 18900,
+    "ratingAvg": 4.6,
+    "downloads": "4.2M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 11100 }
+    ]
+  },
+  {
+    "image": "https://icms-image.slatic.net/images/ims-web/9f6773dd-0bf8-4e3e-aeab-749ca7aa7448.png",
+    "title": "Weatherly",
+    "companyName": "SkyWatch",
+    "id": 11,
+    "description": "Accurate forecasts with live radar and severe weather alerts.",
+    "size": 35,
+    "reviews": 7600,
+    "ratingAvg": 4.2,
+    "downloads": "1.6M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 3000 }
+    ]
+  },
+  {
+    "image": "https://www.divxland.org/wp-content/uploads/2025/02/messenger-thumbnail.png",
+    "title": "Langly",
+    "companyName": "SpeakUp Labs",
+    "id": 12,
+    "description": "Language learning app with AI-based conversation practice.",
+    "size": 72,
+    "reviews": 22500,
+    "ratingAvg": 4.9,
+    "downloads": "7.5M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4300 },
+      { "name": "5 star", "count": 15300 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/KCMTYuiTrKom4Vyf0G4foetVOwhKWzNbHWumV73IXexAIy5TTgZipL52WTt8ICL-oIo",
+    "title": "CalmMind",
+    "companyName": "Tranquil Labs",
+    "id": 13,
+    "description": "Guided meditation, sleep sounds, and focus playlists.",
+    "size": 44,
+    "reviews": 13400,
+    "ratingAvg": 4.8,
+    "downloads": "3.1M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 8550 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/KxeSAjPTKliCErbivNiXrd6cTwfbqUJcbSRPe_IBVK_YmwckfMRS1VIHz-5cgT09yMo",
+    "title": "PhotoVault",
+    "companyName": "SecureBox",
+    "id": 14,
+    "description": "Protect private photos and videos with encryption and face unlock.",
+    "size": 29,
+    "reviews": 9800,
+    "ratingAvg": 4.4,
+    "downloads": "2.1M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 3300 },
+      { "name": "5 star", "count": 4900 }
+    ]
+  },
+  {
+    "image": "https://bestforandroid.com/apk/wp-content/uploads/2021/03/camscanner-apk-featured-image.png",
+    "title": "QuickScan",
+    "companyName": "DocuSoft",
+    "id": 15,
+    "description": "Scan documents and convert them into PDFs instantly with OCR.",
+    "size": 33,
+    "reviews": 15600,
+    "ratingAvg": 4.5,
+    "downloads": "3.8M",
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 10250 }
+    ]
+  }
+]
